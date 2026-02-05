@@ -15,7 +15,10 @@
     <Project Path="Tests/WorkerTemplate.Tests.Unit/WorkerTemplate.Tests.Unit.csproj" />
   </Folder>
   <Folder Name="/Элементы решения/">
+    <File Path="License.MD" />
+    <File Path="LINKS.MD" />
     <File Path="README.md" />
+    <File Path="USAGE.MD" />
   </Folder>
   <Project Path="WorkerTemplate.Worker/WorkerTemplate.Worker.csproj" />
 </Solution>

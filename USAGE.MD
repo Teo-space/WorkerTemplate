@@ -1,13 +1,13 @@
 ﻿### Установка шаблона:
 
 ```
-dotnet new install C:\Users\UserName\Desktop\WebApiTemplate
+dotnet new install C:\Users\UserName\Desktop\WorkerTemplate
 ```
 
 ### Создание решения по шаблону
 
 ```
-dotnet new WebApiTemplate -n Offers -o C:\Users\UserName\Desktop\Offers
+dotnet new WorkerTemplate -n OffersWorker -o C:\Users\UserName\Desktop\OffersWorker
 ```
 
 ### Ссылки на документацию
