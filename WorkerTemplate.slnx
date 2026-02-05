@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/WorkerTemplate.Core.BackgroundServices/WorkerTemplate.Core.BackgroundServices.csproj" Id="71ee6517-521a-4ede-9643-4b8737f19839" />
+    <Project Path="Core/WorkerTemplate.Core.Domain/WorkerTemplate.Core.Domain.csproj" />
+    <Project Path="Core/WorkerTemplate.Core.Interfaces/WorkerTemplate.Core.Interfaces.csproj" />
+    <Project Path="Core/WorkerTemplate.Core.Services/WorkerTemplate.Core.Services.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/WorkerTemplate.Infrastructure.Persistence/WorkerTemplate.Infrastructure.Persistence.csproj" />
+    <Project Path="Infrastructure/WorkerTemplate.Infrastructure.Services/WorkerTemplate.Infrastructure.Services.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/WorkerTemplate.Tests.Infrastructure.Integration/WorkerTemplate.Tests.Infrastructure.Integration.csproj" Id="5db0f639-b689-45af-a194-046d71664305" />
+    <Project Path="Tests/WorkerTemplate.Tests.Infrastructure.Persistence/WorkerTemplate.Tests.Infrastructure.Persistence.csproj" Id="f59df8b2-7ac8-4156-bb43-a909f6772f41" />
+    <Project Path="Tests/WorkerTemplate.Tests.Unit/WorkerTemplate.Tests.Unit.csproj" />
+  </Folder>
+  <Folder Name="/Элементы решения/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="WorkerTemplate.Worker/WorkerTemplate.Worker.csproj" />
+</Solution>

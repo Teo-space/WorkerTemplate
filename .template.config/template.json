@@ -1,0 +1,26 @@
+{
+	"name": "WorkerTemplate",
+	"identity": "Teo.WorkerTemplate",
+	"shortName": "WorkerTemplate",
+	"author": "Teo",
+	"sourceName": "WorkerTemplate",
+
+	"preferNameDirectory": true,
+	"classifications": [ "Worker", "Solution" ],
+	"tags": {
+		"language": "C#",
+		"type": "solution"
+	},
+	"sources": [
+		{
+			"modifiers": [
+				{
+					"include": [ ".dockerignore", ".editorconfig", ".gitignore" ],
+
+					"exclude": [ "**/.git/**", "**/.vs/**", ".template.config", "README.md", "USAGE.MD", "NUGET.MD", "LINKS.MD", "**/*.nuspec" ]
+				}
+
+			]
+		}
+	]
+}
